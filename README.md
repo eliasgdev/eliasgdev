@@ -99,19 +99,19 @@ Sábado                30 commits   ██████░░░░░░░░�
 Domingo                0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
 ```
 
-<sub>Calculado con 125 commits en hora de Bogotá · 2026-11-28</sub>
+<sub>Calculado con 125 commits en hora de Bogotá · 2026-11-29</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> git commit -m "arreglo final" → git commit -m "ahora sí, arreglo final" → git commit -m "por favor".
+> Un buen programador mira a ambos lados antes de cruzar una calle de un solo sentido.
 
 > **¿Sabías que...?**<br>
-> El nombre Bluetooth viene de Harald Bluetooth, un rey vikingo que unificó Dinamarca y Noruega.
+> Brendan Eich creó la primera versión de JavaScript en unos diez días, en mayo de 1995.
 
-<sub>Se actualiza solo todos los días · última actualización: 2026-11-28</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2026-11-29</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
