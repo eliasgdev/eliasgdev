@@ -99,19 +99,19 @@ Sábado                30 commits   ██████░░░░░░░░�
 Domingo                0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
 ```
 
-<sub>Calculado con 125 commits en hora de Bogotá · 2026-12-03</sub>
+<sub>Calculado con 125 commits en hora de Bogotá · 2026-12-04</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> Hay 10 tipos de personas: las que entienden binario y las que no.
+> —En mi máquina funciona. —Perfecto, entonces subimos tu máquina a producción.
 
 > **¿Sabías que...?**<br>
-> El primer "bug" documentado fue una polilla real atrapada en un relé del Harvard Mark II en 1947. El equipo de Grace Hopper la pegó en la bitácora.
+> El 19 de enero de 2038 se desbordan los sistemas que guardan el tiempo Unix en un entero de 32 bits con signo. Es el problema del año 2038.
 
-<sub>Se actualiza solo todos los días · última actualización: 2026-12-03</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2026-12-04</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
