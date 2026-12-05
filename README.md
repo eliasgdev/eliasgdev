@@ -99,19 +99,19 @@ Sábado                30 commits   ██████░░░░░░░░�
 Domingo                0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
 ```
 
-<sub>Calculado con 125 commits en hora de Bogotá · 2026-12-04</sub>
+<sub>Calculado con 125 commits en hora de Bogotá · 2026-12-05</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> —En mi máquina funciona. —Perfecto, entonces subimos tu máquina a producción.
+> ¿Por qué los programadores confunden Halloween con Navidad? Porque OCT 31 = DEC 25.
 
 > **¿Sabías que...?**<br>
-> El 19 de enero de 2038 se desbordan los sistemas que guardan el tiempo Unix en un entero de 32 bits con signo. Es el problema del año 2038.
+> Grace Hopper creó en 1952 el A-0, considerado uno de los primeros compiladores.
 
-<sub>Se actualiza solo todos los días · última actualización: 2026-12-04</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2026-12-05</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
