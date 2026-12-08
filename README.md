@@ -84,34 +84,34 @@ f6c3d29  feat: facturación electrónica DIAN (UBL 2.1, CUFE, firma)
 
 ```text
 Madrugada (00–06)      0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
-Mañana (06–12)        38 commits   ████████░░░░░░░░░░░░░░░░░   30.4 %
-Tarde (12–18)         54 commits   ███████████░░░░░░░░░░░░░░   43.2 %
-Noche (18–24)         33 commits   ███████░░░░░░░░░░░░░░░░░░   26.4 %
+Mañana (06–12)        38 commits   ███████░░░░░░░░░░░░░░░░░░   29.2 %
+Tarde (12–18)         54 commits   ██████████░░░░░░░░░░░░░░░   41.5 %
+Noche (18–24)         38 commits   ███████░░░░░░░░░░░░░░░░░░   29.2 %
 ```
 
 ```text
-Lunes                 15 commits   ███░░░░░░░░░░░░░░░░░░░░░░   12.0 %
-Martes                 6 commits   █░░░░░░░░░░░░░░░░░░░░░░░░    4.8 %
-Miércoles              5 commits   █░░░░░░░░░░░░░░░░░░░░░░░░    4.0 %
-Jueves                18 commits   ████░░░░░░░░░░░░░░░░░░░░░   14.4 %
-Viernes               51 commits   ██████████░░░░░░░░░░░░░░░   40.8 %
-Sábado                30 commits   ██████░░░░░░░░░░░░░░░░░░░   24.0 %
+Lunes                 15 commits   ███░░░░░░░░░░░░░░░░░░░░░░   11.5 %
+Martes                 6 commits   █░░░░░░░░░░░░░░░░░░░░░░░░    4.6 %
+Miércoles              5 commits   █░░░░░░░░░░░░░░░░░░░░░░░░    3.8 %
+Jueves                18 commits   ███░░░░░░░░░░░░░░░░░░░░░░   13.8 %
+Viernes               51 commits   ██████████░░░░░░░░░░░░░░░   39.2 %
+Sábado                35 commits   ███████░░░░░░░░░░░░░░░░░░   26.9 %
 Domingo                0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
 ```
 
-<sub>Calculado con 125 commits en hora de Bogotá · 2026-12-06</sub>
+<sub>Calculado con 130 commits en hora de Bogotá · 2026-12-07</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> Un QA entra a un bar. Pide 1 cerveza. Pide 0 cervezas. Pide 99999999 cervezas. Pide -1 cervezas. Pide un lagarto. Entra el primer cliente real, pregunta dónde está el baño y el bar se incendia.
+> Las dos cosas más difíciles en programación son invalidar la caché, ponerle nombre a las cosas y los errores por uno.
 
 > **¿Sabías que...?**<br>
-> El "Hello, World!" se hizo famoso con el libro The C Programming Language de Kernighan y Ritchie, de 1978.
+> El primer disco duro comercial, el IBM 350 de 1956, guardaba unos 5 MB y pesaba cerca de una tonelada.
 
-<sub>Se actualiza solo todos los días · última actualización: 2026-12-06</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2026-12-07</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
