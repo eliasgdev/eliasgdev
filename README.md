@@ -99,19 +99,19 @@ Sábado                35 commits   ███████░░░░░░░�
 Domingo                0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
 ```
 
-<sub>Calculado con 130 commits en hora de Bogotá · 2026-12-10</sub>
+<sub>Calculado con 130 commits en hora de Bogotá · 2026-12-11</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> ¿Cuántos programadores se necesitan para cambiar un bombillo? Ninguno, eso es un problema de hardware.
+> Hace tres meses: "este código se explica solo". Hoy: "¿quién escribió esto?". git blame: yo.
 
 > **¿Sabías que...?**<br>
-> Desde noviembre de 2017, los 500 supercomputadores más potentes del mundo usan Linux.
+> El primer emoji de la historia se atribuye a Shigetaka Kurita, que en 1999 diseñó un set de 176 íconos de 12×12 píxeles.
 
-<sub>Se actualiza solo todos los días · última actualización: 2026-12-10</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2026-12-11</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
