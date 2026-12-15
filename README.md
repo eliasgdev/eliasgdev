@@ -99,19 +99,19 @@ Sábado                35 commits   ███████░░░░░░░�
 Domingo                0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
 ```
 
-<sub>Calculado con 130 commits en hora de Bogotá · 2026-12-13</sub>
+<sub>Calculado con 130 commits en hora de Bogotá · 2026-12-15</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> Una consulta SQL entra a un bar, se acerca a dos tablas y pregunta: "¿me puedo unir?".
+> ¿Por qué los programadores usan modo oscuro? Porque la luz atrae a los bugs.
 
 > **¿Sabías que...?**<br>
-> El código del computador de guía del Apollo 11, del equipo de Margaret Hamilton, está publicado en GitHub.
+> Margaret Hamilton popularizó el término "ingeniería de software" mientras trabajaba en el programa Apollo.
 
-<sub>Se actualiza solo todos los días · última actualización: 2026-12-13</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2026-12-15</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
