@@ -83,35 +83,35 @@ f6c3d29  feat: facturación electrónica DIAN (UBL 2.1, CUFE, firma)
 **Programo más en la tarde, después de clase.** El día que más commits hago es el **viernes**.
 
 ```text
-Madrugada (00–06)      0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
-Mañana (06–12)        38 commits   ███████░░░░░░░░░░░░░░░░░░   29.2 %
-Tarde (12–18)         54 commits   ██████████░░░░░░░░░░░░░░░   41.5 %
-Noche (18–24)         38 commits   ███████░░░░░░░░░░░░░░░░░░   29.2 %
+Madrugada (00–06)      6 commits   █░░░░░░░░░░░░░░░░░░░░░░░░    2.2 %
+Mañana (06–12)        64 commits   ██████░░░░░░░░░░░░░░░░░░░   24.0 %
+Tarde (12–18)        101 commits   █████████░░░░░░░░░░░░░░░░   37.8 %
+Noche (18–24)         96 commits   █████████░░░░░░░░░░░░░░░░   36.0 %
 ```
 
 ```text
-Lunes                 15 commits   ███░░░░░░░░░░░░░░░░░░░░░░   11.5 %
-Martes                 6 commits   █░░░░░░░░░░░░░░░░░░░░░░░░    4.6 %
-Miércoles              5 commits   █░░░░░░░░░░░░░░░░░░░░░░░░    3.8 %
-Jueves                18 commits   ███░░░░░░░░░░░░░░░░░░░░░░   13.8 %
-Viernes               51 commits   ██████████░░░░░░░░░░░░░░░   39.2 %
-Sábado                35 commits   ███████░░░░░░░░░░░░░░░░░░   26.9 %
-Domingo                0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
+Lunes                 41 commits   ████░░░░░░░░░░░░░░░░░░░░░   15.4 %
+Martes                26 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    9.7 %
+Miércoles             21 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    7.9 %
+Jueves                36 commits   ███░░░░░░░░░░░░░░░░░░░░░░   13.5 %
+Viernes               71 commits   ███████░░░░░░░░░░░░░░░░░░   26.6 %
+Sábado                48 commits   ████░░░░░░░░░░░░░░░░░░░░░   18.0 %
+Domingo               24 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    9.0 %
 ```
 
-<sub>Calculado con 130 commits en hora de Bogotá · 2026-12-22</sub>
+<sub>Calculado con 267 commits en hora de Bogotá · 2026-12-23</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> —¿Qué hace esta función? —No sé, pero si la toco todo deja de funcionar.
+> // TODO: arreglar esto temporalmente (escrito en 2019, todavía en producción).
 
 > **¿Sabías que...?**<br>
-> Java se iba a llamar Oak, pero ese nombre ya estaba registrado.
+> Docker se presentó en PyCon 2013 en una charla relámpago de cinco minutos.
 
-<sub>Se actualiza solo todos los días · última actualización: 2026-12-22</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2026-12-23</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
