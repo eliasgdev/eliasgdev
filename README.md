@@ -84,34 +84,34 @@ f6c3d29  feat: facturación electrónica DIAN (UBL 2.1, CUFE, firma)
 
 ```text
 Madrugada (00–06)      6 commits   █░░░░░░░░░░░░░░░░░░░░░░░░    2.2 %
-Mañana (06–12)        64 commits   ██████░░░░░░░░░░░░░░░░░░░   23.0 %
-Tarde (12–18)        112 commits   ██████████░░░░░░░░░░░░░░░   40.3 %
-Noche (18–24)         96 commits   █████████░░░░░░░░░░░░░░░░   34.5 %
+Mañana (06–12)        64 commits   ██████░░░░░░░░░░░░░░░░░░░   22.9 %
+Tarde (12–18)        112 commits   ██████████░░░░░░░░░░░░░░░   40.1 %
+Noche (18–24)         97 commits   █████████░░░░░░░░░░░░░░░░   34.8 %
 ```
 
 ```text
-Lunes                 41 commits   ████░░░░░░░░░░░░░░░░░░░░░   14.7 %
-Martes                26 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    9.4 %
-Miércoles             21 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    7.6 %
+Lunes                 42 commits   ████░░░░░░░░░░░░░░░░░░░░░   15.1 %
+Martes                26 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    9.3 %
+Miércoles             21 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    7.5 %
 Jueves                36 commits   ███░░░░░░░░░░░░░░░░░░░░░░   12.9 %
-Viernes               71 commits   ██████░░░░░░░░░░░░░░░░░░░   25.5 %
-Sábado                59 commits   █████░░░░░░░░░░░░░░░░░░░░   21.2 %
+Viernes               71 commits   ██████░░░░░░░░░░░░░░░░░░░   25.4 %
+Sábado                59 commits   █████░░░░░░░░░░░░░░░░░░░░   21.1 %
 Domingo               24 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    8.6 %
 ```
 
-<sub>Calculado con 278 commits en hora de Bogotá · 2026-12-28</sub>
+<sub>Calculado con 279 commits en hora de Bogotá · 2026-12-29</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> git commit -m "arreglo final" → git commit -m "ahora sí, arreglo final" → git commit -m "por favor".
+> Un buen programador mira a ambos lados antes de cruzar una calle de un solo sentido.
 
 > **¿Sabías que...?**<br>
-> El nombre Bluetooth viene de Harald Bluetooth, un rey vikingo que unificó Dinamarca y Noruega.
+> Brendan Eich creó la primera versión de JavaScript en unos diez días, en mayo de 1995.
 
-<sub>Se actualiza solo todos los días · última actualización: 2026-12-28</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2026-12-29</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
