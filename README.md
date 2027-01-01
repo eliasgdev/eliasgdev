@@ -99,19 +99,19 @@ Sábado                59 commits   █████░░░░░░░░░�
 Domingo               24 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    8.6 %
 ```
 
-<sub>Calculado con 279 commits en hora de Bogotá · 2026-12-31</sub>
+<sub>Calculado con 279 commits en hora de Bogotá · 2027-01-01</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> Cada vez que alguien dice "es solo un botón", un estimado se triplica.
+> Mi código compila a la primera. Ahora estoy preocupado.
 
 > **¿Sabías que...?**<br>
-> Ley de Hofstadter: siempre toma más tiempo del que esperas, incluso si tienes en cuenta la Ley de Hofstadter.
+> Brain, de 1986, se considera el primer virus para PC de IBM. Sus autores pusieron en el código su nombre, su dirección y su teléfono.
 
-<sub>Se actualiza solo todos los días · última actualización: 2026-12-31</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2027-01-01</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
