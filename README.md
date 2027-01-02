@@ -99,19 +99,19 @@ Sábado                59 commits   █████░░░░░░░░░�
 Domingo               24 commits   ██░░░░░░░░░░░░░░░░░░░░░░░    8.6 %
 ```
 
-<sub>Calculado con 279 commits en hora de Bogotá · 2027-01-01</sub>
+<sub>Calculado con 279 commits en hora de Bogotá · 2027-01-02</sub>
 <!-- HORARIO:FIN -->
 
 ## Commit del día
 
 <!-- DIA:INICIO -->
 > **Chiste del día**<br>
-> Mi código compila a la primera. Ahora estoy preocupado.
+> Hay 10 tipos de personas: las que entienden binario y las que no.
 
 > **¿Sabías que...?**<br>
-> Brain, de 1986, se considera el primer virus para PC de IBM. Sus autores pusieron en el código su nombre, su dirección y su teléfono.
+> El primer "bug" documentado fue una polilla real atrapada en un relé del Harvard Mark II en 1947. El equipo de Grace Hopper la pegó en la bitácora.
 
-<sub>Se actualiza solo todos los días · última actualización: 2027-01-01</sub>
+<sub>Se actualiza solo todos los días · última actualización: 2027-01-02</sub>
 <!-- DIA:FIN -->
 
 ## Actividad
